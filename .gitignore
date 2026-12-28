@@ -1,0 +1,6 @@
+*.zip
+__pycache__/
+*.pyc
+小芽英语_Unit1_完整单文件版.html
+.DS_Store
+Thumbs.db
